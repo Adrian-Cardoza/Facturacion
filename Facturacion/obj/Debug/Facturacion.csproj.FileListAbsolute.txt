@@ -1,0 +1,7 @@
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\bin\Debug\Facturacion.exe.config
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\bin\Debug\Facturacion.exe
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\bin\Debug\Facturacion.pdb
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\obj\Debug\Facturacion.exe
+C:\Users\Adrian\Documents\UNAB\CICLO 3\Análisis y Diseño de Sistemas\Facturacion\Facturacion\obj\Debug\Facturacion.pdb

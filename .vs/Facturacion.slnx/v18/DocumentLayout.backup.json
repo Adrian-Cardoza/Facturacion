@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|c:\\users\\adrian\\documents\\unab\\ciclo 3\\an\u00E1lisis y dise\u00F1o de sistemas\\facturacion\\facturacion\\legacy\\sistemafacturacionviejo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\legacy\\sistemafacturacionviejo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|c:\\users\\adrian\\documents\\unab\\ciclo 3\\an\u00E1lisis y dise\u00F1o de sistemas\\facturacion\\facturacion\\business\\ifacturamoderna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\business\\ifacturamoderna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|c:\\users\\adrian\\documents\\unab\\ciclo 3\\an\u00E1lisis y dise\u00F1o de sistemas\\facturacion\\facturacion\\adapters\\facturaadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\adapters\\facturaadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|c:\\users\\adrian\\documents\\unab\\ciclo 3\\an\u00E1lisis y dise\u00F1o de sistemas\\facturacion\\facturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E4DAAEB-228D-458C-86CC-5D32114051B1}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IFacturaModerna.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Business\\IFacturaModerna.cs",
+              "RelativeDocumentMoniker": "Facturacion\\Business\\IFacturaModerna.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Business\\IFacturaModerna.cs",
+              "RelativeToolTip": "Facturacion\\Business\\IFacturaModerna.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T01:53:58.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SistemaFacturacionViejo.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Legacy\\SistemaFacturacionViejo.cs",
+              "RelativeDocumentMoniker": "Facturacion\\Legacy\\SistemaFacturacionViejo.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Legacy\\SistemaFacturacionViejo.cs",
+              "RelativeToolTip": "Facturacion\\Legacy\\SistemaFacturacionViejo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T01:49:43.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FacturaAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Adapters\\FacturaAdapter.cs",
+              "RelativeDocumentMoniker": "Facturacion\\Adapters\\FacturaAdapter.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Adapters\\FacturaAdapter.cs",
+              "RelativeToolTip": "Facturacion\\Adapters\\FacturaAdapter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T01:49:35.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Program.cs",
+              "RelativeDocumentMoniker": "Facturacion\\Program.cs",
+              "ToolTip": "C:\\Users\\Adrian\\Documents\\UNAB\\CICLO 3\\An\u00E1lisis y Dise\u00F1o de Sistemas\\Facturacion\\Facturacion\\Program.cs",
+              "RelativeToolTip": "Facturacion\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T01:46:31.003Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
